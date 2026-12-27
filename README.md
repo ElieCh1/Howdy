@@ -8,7 +8,7 @@ Howdy is a free multi-account manager for Roblox on Windows. Run multiple Roblox
 
 ## How to launch multiple Roblox accounts at once
 
-1. [Download Howdy](https://github.com/ElieCh1/Howdy/releases/latest) and open it. It's free, and there's nothing to install.
+1. [Download Howdy](https://github.com/ElieCh1/Howdy/releases/latest) and open it. It's free.
 2. Press **Add account** and sign in on Roblox's own page. Do that for each account.
 3. Select the accounts you want, pick a game and press **Join**. They open one after another.
 
